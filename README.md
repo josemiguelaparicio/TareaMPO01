@@ -4,7 +4,7 @@ La razón de este proyecto es aprender el uso de la herramienta colaboratva **Gi
 Para ello creamos un página web donde ir colocando la información relevante del CFGS DAM como horarios de tutorías, exámenes, etc. que se irán implementando progresivamente.
 # Tabla de contenido
 
-- [Instalación](#nstalacion)
+- [Instalación](#instalacion)
 - [Uso](#uso)
 - [Mejoras](#mejoras)
 - [Contribuciones](#contribuciones)
