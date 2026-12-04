@@ -4,15 +4,43 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mi Proyecto Web</title>
-</head>
-<body>
+    <style>
+        /* Estilos para que la tabla se vea igual que en la imagen */
+        table {
+            width: 75%;
+            border-collapse: collapse;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            margin-top: 15px;
+        }
+        th, td {
+            border: 1px solid #000;
+            padding: 10px 8px;
+        }
+        th {
+            background-color: #ffffff;
+            font-weight: normal;
+        }
+        /* Mantiene la columna de las horas (2ª columna) siempre en una sola línea */
+        tbody td:nth-child(2) {
+            white-space: nowrap;
+        }
+        /* Color verde claro de las celdas destacadas */
+        .verde {
+            background-color: #a9d08e;
+        }
+    </style>
+    </head>
+    <body>
     <!-- 1. Menú de navegación -->
     <header>
         <nav>
             <ul>
                 <li><a href="#inicio">Inicio</a></li>
-		        <li><a href="#proyectoinicial">Proyecto Inicial</a></li>
+                <li><a href="#proyectoinicial">Proyecto Inicial</a></li>
                 <li><a href="#modificaciones">Modificaciones</a></li>
+                <li><a href="#horario">Horario DAM</a></li>
                 <li><a href="#contacto">Contacto</a></li>
             </ul>
         </nav>
@@ -25,14 +53,81 @@
             <p>Este es un proyecto para aprender Git y GitHub.</p>
         </section>
 
-	<section id="proyectoinicial">
+        <section id="proyectoinicial">
             <h2>Proyecto Inicial</h2>
             <p>El proyecto inicial consta de un inicio de presentación y una breve explicación</p>
-        </section
+        </section>
 
         <section id="modificaciones">
             <h2>Modificaciones</h2>
             <p>Se hace la primera modificación añadiendo un navegador, secciones de navegación y este mismo párrafo.</p>
+	    <p>Se hace la segunda modificación añadiendo una sección con la tabla de horarios de tutorías DAM, un estilo a esta tabla, un item Horario DAM al navegador y este mismo párrafo.</p>
+        </section>
+
+        <!-- Nueva sección con la tabla del horario -->
+        <section id="horario">
+            <h2>Horario Videotutorías DAM</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th colspan="2">DAM</th>
+                        <th>Lunes</th>
+                        <th>Martes</th>
+                        <th>Miércoles</th>
+                        <th>Jueves</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>15:50 - 16:40</td>
+                        <td class="verde">0373. Lenguajes de marcas y sistemas de gestión de información</td>
+                        <td class="verde">1708. Sostenibilidad aplicada al sistema productivo</td>
+                        <td class="verde">0179. Inglés profesional</td>
+                        <td>0491. Sistemas de gestión empresarial</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td width>16:45 - 17:35</td>
+                        <td>0488. Desarrollo de interfaces</td>
+                        <td class="verde">0487. Entornos de desarrollo</td>
+                        <td>0486. Acceso a datos</td>
+                        <td class="verde">1665. Digitalización aplicada al sistema productivo</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>17:40 - 18:30</td>
+                        <td class="verde">1710. Itinerario personal para la empleabilidad II</td>
+                        <td>0485. Programación</td>
+                        <td>0483. Sistemas informáticos</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>18:50 - 19:40</td>
+                        <td class="verde">1709. Itinerario personal para la empleabilidad I</td>
+                        <td>0485. Programación</td>
+                        <td class="verde">0492. Proyecto intermodular de desarrollo de aplicaciones multiplataforma</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>19:45 - 20:35</td>
+                        <td>0484. Bases de Datos</td>
+                        <td>0489. Programación multimedia y dispositivos móviles</td>
+                        <td class="verde">Módulo profesional optativo</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>20:40 - 21:30</td>
+                        <td></td>
+                        <td></td>
+                        <td class="verde">0490. Programación de servicios y procesos</td>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
         </section>
 
         <section id="contacto">
